@@ -1,0 +1,22 @@
+{
+  "name": "html2pptx-cli",
+  "version": "1.0.0",
+  "description": "Convert HTML slides to native editable PPTX (DeepPresenter approach)",
+  "main": "html2pptx.js",
+  "type": "commonjs",
+  "bin": {
+    "html2pptx": "./convert.js"
+  },
+  "scripts": {
+    "convert": "node convert.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": ["html", "pptx", "powerpoint", "slides", "converter", "presentation"],
+  "license": "MIT",
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "minimist": "^1.2.8",
+    "playwright": "^1.57.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}
